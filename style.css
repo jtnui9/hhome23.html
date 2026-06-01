@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+}
+table{
+    border-collapse: collapse;
+
+}
+td, th{
+    border: 1px solid black;
+    width: 100px;
+    height: 50px;
+    text-align: center;
+}
+.corner{
+    background: yellow;
+    width: 60px;
+}
+.head{
+    background: #e6bc92;
+    color: brown;
+}
+
+.left{
+    background: lime;
+    width: 60px;
+}
+.side{
+    background: #e6bc92;
+    width: 35px;
+}
+.gray{
+    background: rgb(255, 255, 255);
+}
+.yellow{
+    background: yellow;
+}
+.green{
+    background: lime;
+}
+.feedback{
+    font-size: 32px;
+    background: white;
+}
